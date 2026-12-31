@@ -13,14 +13,14 @@ Version 0.1.0, an early build.
 ## Download
 
 Get **HeavensGate-windows.zip** from the [releases page](https://github.com/KalleGnOhm/HeavensGate-releases/releases)
-(64-bit Windows). Unzip it and copy the **HeavensGate.vst3** folder to
+(64-bit Windows). Unzip it, copy the **HeavensGate.vst3** folder to
 
-    %LOCALAPPDATA%\Programs\Common\VST3
+    C:\Program Files\Common Files\VST3
 
-(paste that into Explorer's address bar; make the folder if it is not there), then restart your DAW or rescan.
+(Windows asks for permission), then restart your DAW or rescan.
 
-> **Why that folder?** The plugin can only update itself where you may write without administrator rights. It also
-> works from `C:\Program Files\Common Files\VST3`, but there you update by hand.
+> **Updating:** writing to that folder takes administrator rights, so in 0.1.0 the **get** button shows
+> "couldn't update" there. Download the new zip and replace the folder instead.
 
 ## What it is
 
