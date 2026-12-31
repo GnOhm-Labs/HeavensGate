@@ -3,8 +3,8 @@
 **A MIDI arpeggiator and step sequencer that looks like a piece of hardware.**
 A VST3 plugin for 64-bit Windows, by GnOhm-Labs.
 
-**Made together with [Claude Code](https://claude.com/claude-code):** the ideas, the choices and the testing
-are GnOhm-Labs'; Claude, Anthropic's AI, wrote the code with me.
+**Made with [Claude Code](https://claude.com/claude-code):** the ideas, the choices and the testing
+are GnOhm-Labs'; Claude, Anthropic's AI, wrote the code for me.
 
 Version 0.1.0, an early build.
 
