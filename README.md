@@ -18,7 +18,7 @@ Version 0.1.0, an early build.
 
 ## Download
 
-Get **HeavensGate-windows.zip** from the [releases page](https://github.com/KalleGnOhm/HeavensGate-releases/releases)
+Get **HeavensGate-windows.zip** from the [releases page](https://github.com/KalleGnOhm/HeavensGate/releases)
 (64-bit Windows). Unzip it, copy the **HeavensGate.vst3** folder to
 
     C:\Program Files\Common Files\VST3
@@ -69,6 +69,6 @@ This repository holds the downloads and the manual. The source code is not publi
 - Windows only, and not code-signed.
 - Tested mostly in Reaper.
 
-Found something wrong? [Open an issue](https://github.com/KalleGnOhm/HeavensGate-releases/issues).
+Found something wrong? [Open an issue](https://github.com/KalleGnOhm/HeavensGate/issues).
 
 VST is a registered trademark of Steinberg Media Technologies GmbH.
