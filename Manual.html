@@ -107,12 +107,21 @@ off.</p>
   <tr><td>Once</td><td>Plays through one time and stops.</td></tr>
 </table>
 <h3>Re-trigger: when the pattern starts over</h3>
+<p>These four buttons decide what sends the pattern back to its first step. (In Reverse, the first step played is the
+last one in the line.)</p>
 <table>
-  <tr><td>New chord</td><td>When you press a key with nothing else held. STEP starts over too; while the host plays, REC keeps its place.</td></tr>
-  <tr><td>New note</td><td>On every new key.</td></tr>
-  <tr><td>Every bar</td><td>At each bar line, and on a new chord. A REC or STEP sequence longer than a bar gets as many bars as it takes to play through.</td></tr>
-  <tr><td>Free</td><td>Never. It follows the song position, so a passage always plays the same.</td></tr>
+  <tr><td>New chord</td><td>Pressing a key when nothing else is held starts over. Adding notes to a chord you are holding does not. On REC, while the host plays, the line keeps its place instead.</td></tr>
+  <tr><td>New note</td><td>Every new key starts over, also one added to a held chord.</td></tr>
+  <tr><td>Every bar</td><td>Starts over at each bar line, and on a new chord. A REC or STEP sequence longer than a bar gets as many bars as it takes to play through.</td></tr>
+  <tr><td>Free</td><td>Keys never start it over. It follows the song position, so the same place in the song plays the same step every time.</td></tr>
 </table>
+<p><b>New chord or Free?</b> Use <b>New chord</b> when you want your playing to lead: each chord starts the pattern
+from the top. Use <b>Free</b> when you want the pattern to run underneath: your keys change the notes, and it carries
+on where the song is. If a clip sends a new note often, New chord will keep jumping back to the start, and a long line
+may never reach its end; Free lets it run through.</p>
+<p>On STEP with no key pressed yet, New chord and New note follow the song position. The first key starts the line
+over, and it counts from there until the host stops, jumps or loops.</p>
+<p><b>Once</b> playback is the exception: a new chord always starts it again, whichever button is lit.</p>
 <h3>Latch</h3>
 <p>Keeps the chord playing after you let go. The next chord replaces it.</p>
 
