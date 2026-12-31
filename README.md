@@ -10,9 +10,11 @@ Version 0.1.0, an early build.
 
 ![The ARP page: holding Cmaj7, with the pattern it plays](docs/screenshots/arp.png)
 
-**Two looks:** right-click the bare panel to change between light and dark.
+**Three looks:** white, striped and plain black. Right-click the bare panel to change.
 
-![The same page in the dark look](docs/screenshots/dark.png)
+![The striped look](docs/screenshots/striped.png)
+
+![The plain black look](docs/screenshots/plain.png)
 
 ## Download
 
@@ -40,7 +42,7 @@ your DAW. It makes **no sound of its own**: put it on a track before a synth.
 - **Rhythm**: Euclidean fills and rotation, gate length, chance and mutate, with a seed that makes it repeatable.
 - **Playing**: loop, chaos or once; re-trigger on a new chord, a new note, every bar or never; latch.
 - **Chord names** on the display.
-- **Looks**: light or dark, changed with a right click on the panel.
+- **Looks**: white, striped or plain black, changed with a right click on the panel.
 - **Presets**: save, load and step through them from the panel.
 - **Updates**: the display says when a newer version is out, and **get** installs it.
 
