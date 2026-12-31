@@ -8,5 +8,5 @@ First release, for 64-bit Windows.
 - Euclidean rhythm, chance, mutate, latch and re-trigger modes.
 - Chord names on the display.
 - Presets.
-- Three looks (white, striped, plain black), changed with a right click on the panel.
+- Three skins (White, Striped, Black), from a right-click menu.
 - An update line on the display with a **get** button.
