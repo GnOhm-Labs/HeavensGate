@@ -50,8 +50,8 @@ The full guide is [Manual.pdf](Manual.pdf), and what changed is in [CHANGELOG.md
 | Part | Who made it | License |
 |---|---|---|
 | The plugin: arpeggiator, sequencer, panel, presets, updater and manual | GnOhm-Labs/Claude Code | free download |
-| Plugin interface: the VST 3 SDK | Steinberg | [MIT](LICENSE-VST3.txt) |
-| Window toolkit: VSTGUI | Steinberg | [BSD 3-clause](LICENSE-VSTGUI.txt) |
+| Plugin interface: the VST 3 SDK | Steinberg | [MIT](licenses/VST3.txt) |
+| Window toolkit: VSTGUI | Steinberg | [BSD 3-clause](licenses/VSTGUI.txt) |
 
 This repository holds the downloads and the manual. The source code is not published.
 
