@@ -1,4 +1,4 @@
-# Heavens Gate
+# Heavens Gate (Early Build)
 
 **A MIDI arpeggiator and step sequencer that looks like a piece of hardware.**
 A VST3 plugin for 64-bit Windows, by GnOhm-Labs.
