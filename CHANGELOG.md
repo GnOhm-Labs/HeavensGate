@@ -5,7 +5,6 @@
 First release, for 64-bit Windows.
 
 - ARP, REC and STEP pages.
-- The STEP page turns with the step playing.
 - Euclidean rhythm, chance, mutate, latch and re-trigger modes.
 - Chord names on the display.
 - Presets.

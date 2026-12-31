@@ -31,7 +31,7 @@ your DAW. It makes **no sound of its own**: put it on a track before a synth.
 
 - **ARP**: up, down, up/down, join, spread and random, over 1 to 4 octaves, with the pattern shown as it plays.
 - **REC**: step-record notes, chords, rests and ties from your keyboard, then transpose the line by holding a key.
-- **STEP**: a slider sequencer of 1 to 128 steps that stays in the scale you pick; the page turns as it plays.
+- **STEP**: a slider sequencer of 1 to 128 steps that stays in the scale you pick.
 - **Orders** for REC and STEP: forward, reverse, ping-pong, pendulum, zigzag, walk and random.
 - **Rhythm**: Euclidean fills and rotation, gate length, chance and mutate, with a seed that makes it repeatable.
 - **Playing**: loop, chaos or once; re-trigger on a new chord, a new note, every bar or never; latch.
