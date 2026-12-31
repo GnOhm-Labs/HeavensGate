@@ -1,0 +1,29 @@
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [version.txt, HeavensGate-windows.zip, Manual.pdf]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # a new number in version.txt makes a release; the same number again replaces its files
+      - name: Put the files on the release for this version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(tr -d '[:space:]' < version.txt)
+          tag="v$version"
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            awk -v head="## $version" '{sub(/\r$/, "")} $0 == head {on=1; next} /^## / {on=0} on' CHANGELOG.md > notes.md
+            printf '\nUnzip and copy HeavensGate.vst3 to C:\\Program Files\\Common Files\\VST3. Manual.pdf is the full guide.\n' >> notes.md
+            gh release create "$tag" --target "$GITHUB_SHA" --latest --title "Heavens Gate $version" --notes-file notes.md
+          fi
+          gh release upload "$tag" HeavensGate-windows.zip Manual.pdf --clobber
