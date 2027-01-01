@@ -6,7 +6,7 @@ A VST3 plugin for 64-bit Windows, by GnOhm-Labs.
 **Made with [Claude Code](https://claude.com/claude-code):** the ideas, the choices and the testing
 are GnOhm-Labs'; Claude, Anthropic's AI, wrote the code for me.
 
-Version 0.1.0, an early build.
+Version 0.1.1, an early build.
 
 ![The ARP page: holding Cmaj7, with the notes it plays and their velocities](docs/screenshots/arp.png)
 
