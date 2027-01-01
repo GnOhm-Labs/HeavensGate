@@ -1,5 +1,13 @@
 # Changes
 
+## 0.1.2
+
+- Slide, 303 style, on ARP, REC and STEP: overlapping notes or pitch bend.
+- Ratchet: strike a step 1 to 4 times.
+- STEP: velocity for each step.
+- One row of sliders at a time, picked with a selector; a page display on every page.
+- ARP Random plays every note once before any comes back.
+
 ## 0.1.1
 
 - Two new skins: Cyberpunk and Vintage.
