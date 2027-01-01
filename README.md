@@ -13,9 +13,9 @@ are GnOhm-Labs'; Claude, Anthropic's AI, wrote the code for me.
 
 Version 0.1.2, an early build.
 
-![The ARP page: holding Cmaj7, with the notes it plays and their velocities](docs/screenshots/arp.png)
-
 **Seven skins:** White, Striped, Black, Cyberpunk, Vintage, Black & White and White & Black. Right-click an empty spot on the panel for the menu.
+
+![The ARP page: holding Cmaj7, with the notes it plays and their velocities](docs/screenshots/arp.png)
 
 ![The striped look](docs/screenshots/striped.png)
 
