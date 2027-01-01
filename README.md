@@ -4,8 +4,6 @@ ARP turns the chord you hold into a pattern. REC records notes and chords step b
 
 VST3 for 64-bit Windows. An early build (0.1.2). Unzip and copy the HeavensGate.vst3 folder to C:\Program Files\Common Files\VST3, then rescan in your DAW.
 
-Manual, pictures and updates: https://github.com/GnOhm-Labs/HeavensGate
-
 Made by GnOhm-Labs, 
 
 Framework made with Claude Code.
