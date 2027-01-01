@@ -10,9 +10,13 @@ Version 0.1.1, an early build.
 
 ![The ARP page: holding Cmaj7, with the notes it plays and their velocities](docs/screenshots/arp.png)
 
-**Three skins:** White, Striped and Black. Right-click an empty spot on the panel for the menu.
+**Five skins:** White, Striped, Black, Cyberpunk and Vintage. Right-click an empty spot on the panel for the menu.
 
 ![The striped look](docs/screenshots/striped.png)
+
+![The Cyberpunk look](docs/screenshots/cyber.png)
+
+![The Vintage look](docs/screenshots/vintage.png)
 
 ![The plain black look](docs/screenshots/plain.png)
 
@@ -44,7 +48,7 @@ your DAW. It makes **no sound of its own**: put it on a track before a synth.
 - **Playing**: loop, chaos or once; re-trigger on a new chord, a new note, every bar or never; latch.
 - **Drag MIDI**: drag the pattern on to a track as a MIDI file.
 - **Chord names** on the display.
-- **Skins**: White, Striped or Black, from a right-click menu.
+- **Skins**: White, Striped, Black, Cyberpunk or Vintage, from a right-click menu.
 - **Presets**: save, load and step through them from the panel.
 - **Updates**: the display says when a newer version is out, and **get** installs it.
 

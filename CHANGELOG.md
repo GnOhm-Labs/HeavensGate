@@ -2,6 +2,7 @@
 
 ## 0.1.1
 
+- Two new skins: Cyberpunk and Vintage.
 - Drag MIDI: drag the pattern on to a track in your DAW.
 - ARP: velocity, rest and tie for each step.
 - ARP: a length of 1 to 32 steps for short loops.
