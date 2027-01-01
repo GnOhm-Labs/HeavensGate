@@ -30,7 +30,7 @@ track before a synth.</p>
 <h2>Contents</h2>
 <ol class="toc">
   <li>What is new</li><li>Installing</li><li>A first sound</li><li>The panel</li><li>Knobs and rhythm</li>
-  <li>Order, rate and play</li><li>ARP page</li><li>REC page</li><li>STEP page</li><li>Drag MIDI</li><li>Presets</li><li>Updates</li>
+  <li>Order, rate and play</li><li>ARP page</li><li>REC page</li><li>STEP page</li><li>Ratchet and slide</li><li>Drag MIDI</li><li>Presets</li><li>Updates</li>
   <li>If something goes wrong</li><li>Credits</li>
 </ol>
 
@@ -71,8 +71,8 @@ in the box below it, then set <b>Monitor</b> to <b>In</b>.</p>
   <tr><td>Knobs</td><td>Note length, seed, rhythm, chance and mutate.</td></tr>
   <tr><td>Order, rate, play</td><td>Three rows of buttons. The lit one in each group is the current choice.</td></tr>
   <tr><td>Display</td><td>Page, order, rate, tempo, playback, rhythm dots, chord name and, for a few seconds after opening, the version.</td></tr>
-  <tr><td>Under the display</td><td>On STEP, the scale. On ARP and REC this box is empty.</td></tr>
-  <tr><td>Bottom</td><td>A row with the page's own controls and <b>drag MIDI</b>, then sixteen steps: velocities on ARP and REC, note sliders on STEP.</td></tr>
+  <tr><td>Under the display</td><td>The slide settings while the slide row is showing. Otherwise the scale on STEP, and nothing on ARP and REC.</td></tr>
+  <tr><td>Bottom</td><td>A row with the page's own controls and <b>drag MIDI</b>, then sixteen steps. One row of sliders shows at a time: pick it with the arrows beside its name. The <b>page</b> arrows turn to the next 16 steps, and a dot for each page sits beside the number.</td></tr>
 </table>
 <figure><img src="manual/screen.png" alt="The display" style="width:38%"></figure>
 <h3>Skins</h3>
@@ -136,13 +136,14 @@ over, and it counts from there until the host stops, jumps or loops.</p>
   <tr><td>Up, Down</td><td>Lowest to highest, or highest to lowest.</td></tr>
   <tr><td>Up/Down</td><td>Up then down, without repeating the top and bottom.</td></tr>
   <tr><td>Join, Spread</td><td>From the outer notes inward, or from the middle outward.</td></tr>
-  <tr><td>Random</td><td>Different every time. The note names show as the steps play.</td></tr>
+  <tr><td>Random</td><td>Shuffled: every note plays once before any comes back, and never the same one twice in a row. The note names show as the steps play.</td></tr>
   <tr><td>octaves</td><td>Spreads the pattern over 1 to 4 octaves.</td></tr>
   <tr><td>length</td><td>Starts the pattern over after 1 to 32 steps, so that it loops, for example, every 5. Rhythm, Chaos, chance and mutate start over with it. <b>off</b> lets it run. Use the arrows, or drag or mouse-wheel on the number.</td></tr>
   <tr><td>note</td><td>The note each step will play. The playing step is lit; a dot is a step the Euclidean rhythm keeps silent.</td></tr>
+  <tr><td>Rows</td><td><b>velocity</b>, <b>ratchet</b> or <b>slide</b>, picked with the arrows.</td></tr>
   <tr><td>velocity</td><td>A grey slider is untouched and plays as hard as you do. Drag, or draw across several, to set steps yourself. Right-click lets a step follow your playing again.</td></tr>
   <tr><td>rest, tie</td><td>Silence a step, or hold the note before it through this step.</td></tr>
-  <tr><td>page, reset lane</td><td>Two pages of 16 steps. With length off, velocities, rests and ties repeat every 32 steps. <b>reset lane</b> clears them all.</td></tr>
+  <tr><td>page, reset lane</td><td>Two pages of 16 steps. With length off, velocities, rests, ties, ratchets and slides repeat every 32 steps. <b>reset lane</b> clears them all.</td></tr>
 </table>
 
 <h2>8. REC page</h2>
@@ -158,6 +159,7 @@ over, and it counts from there until the host stops, jumps or loops.</p>
   <tr><td>rest, tie (top row)</td><td>Add a silent step, or hold the previous step one step longer. The sustain pedal writes a rest, or a tie while a key is held.</td></tr>
   <tr><td>back, clear</td><td>Remove the last step, or empty the line.</td></tr>
   <tr><td>rest, tie (under a step)</td><td>Switch that step to a rest or a tie. Click again and its notes come back.</td></tr>
+  <tr><td>Rows</td><td><b>velocity</b>, <b>ratchet</b> or <b>slide</b>, picked with the arrows.</td></tr>
   <tr><td>velocity</td><td>Drag, or draw across several steps. A chord's notes are all set together. Right-click puts a step at 102.</td></tr>
   <tr><td>Playing it</td><td>While the host runs it plays with no keys held. Hold a key to transpose: the first recorded note is the key that leaves it unchanged. With the host stopped, hold a key.</td></tr>
   <tr><td>Order</td><td>Forward, Reverse, Ping-pong (each end once), Pendulum (each end twice), Zigzag (two on, one back), Walk (to a neighbour) and Random. Ties are ignored in Chaos, Random and Walk.</td></tr>
@@ -170,15 +172,33 @@ over, and it counts from there until the host stops, jumps or loops.</p>
 <table>
   <tr><td>Scale</td><td>Pick the root under the display, then the scale with the arrows beside its name: chromatic, major, minor, harmonic minor, dorian, mixolydian, major penta or minor penta.</td></tr>
   <tr><td>octaves</td><td>1 to 4: how far the sliders reach above and below the middle.</td></tr>
+  <tr><td>Rows</td><td><b>notes</b>, <b>velocity</b>, <b>ratchet</b> or <b>slide</b>, picked with the arrows.</td></tr>
+  <tr><td>velocity</td><td>How hard each step plays, 102 until you change it. Drag, or draw across several.</td></tr>
   <tr><td>Sliders</td><td>The middle is the root, or the key you hold; each notch is one note of the scale. Drag across to draw a shape, right-click for the middle.</td></tr>
   <tr><td>on, tie</td><td>Mute a step, or hold the previous note. A note and its ties light up together.</td></tr>
-  <tr><td>Length</td><td>16 steps to a page, pages 1 to 8, with a light under the one that is playing. Use −16, −1, +1 and +16, or <b>set end</b> and click the last step.</td></tr>
+  <tr><td>Length</td><td>16 steps to a page, pages 1 to 8. Use −16, −1, +1 and +16, or <b>set end</b> and click the last step.</td></tr>
   <tr><td>Playing it</td><td>While the host runs it plays with no keys held. It follows the song position until a key starts it over (New chord or New note). With Free it always follows the song, so a short host loop plays only part of a long sequence.</td></tr>
 </table>
 
-<h2>10. Drag MIDI</h2>
+<h2>10. Ratchet and slide</h2>
+<p>Both are rows of their own on ARP, REC and STEP. Pick one with the arrows under the buttons.</p>
+<h3>Ratchet</h3>
+<p>Strikes a step 1 to 4 times in the space of one. Drag the slider, draw across several, or use the mouse wheel.</p>
+<figure><img src="docs/screenshots/ratchet.png" alt="The ARP page with ratchets on some steps"></figure>
+<h3>Slide</h3>
+<p>A lit step runs into the next one, like the slide on a 303. Click the round button, or draw across several.
+On a tied note, set the slide on its last tie. Pick how it is done in the box under the display.</p>
+<figure><img src="docs/screenshots/slide.png" alt="The STEP page with slides, using pitch bend"></figure>
+<table>
+  <tr><td>Overlap</td><td>The note is held until just after the next one starts. Set your synth to mono and legato, and add some glide; the synth decides how long the glide takes.</td></tr>
+  <tr><td>Pitch bend</td><td>The held note is bent to the next pitch, without being struck again, in about 60 ms at 120 BPM. Set <b>bend range</b> to the same number as your synth's pitch bend range (12 to start with), or slides land on the wrong note.</td></tr>
+  <tr><td>When bend cannot be used</td><td>A chord, a step with a ratchet, or a jump bigger than the bend range overlaps instead.</td></tr>
+  <tr><td>Same note</td><td>Sliding into the same note joins the two.</td></tr>
+</table>
+
+<h2>11. Drag MIDI</h2>
 <p>Drag the <b>drag MIDI</b> button on to a track in your DAW to get the page's pattern as a MIDI file. Order, octaves,
-rate, gate, rhythm, chance, mutate, velocities, rests, ties and the scale all go with it.</p>
+rate, gate, rhythm, chance, mutate, velocities, rests, ties, ratchets, slides (pitch bend too) and the scale all go with it.</p>
 <table>
   <tr><td>Length</td><td>The box beside the button: <b>auto</b>, or 1, 2, 4, 8 or 16 bars. Auto picks a length that loops cleanly, up to 16 bars, or 4 bars where the pattern never quite repeats.</td></tr>
   <tr><td>Notes</td><td>ARP uses the chord you hold, or the last one you played. REC and STEP are transposed only while you hold a key.</td></tr>
@@ -186,7 +206,7 @@ rate, gate, rhythm, chance, mutate, velocities, rests, ties and the scale all go
   <tr><td>Files</td><td>Kept in Documents\VST3 Presets\Heavens Gate\MIDI, so that a project pointing at one keeps finding it.</td></tr>
 </table>
 
-<h2>11. Presets</h2>
+<h2>12. Presets</h2>
 <p>A preset holds every setting, the recorded line, the sliders and the velocities.</p>
 <table>
   <tr><td>save</td><td>Asks for a name and writes a .vstpreset file.</td></tr>
@@ -196,7 +216,7 @@ rate, gate, rhythm, chance, mutate, velocities, rests, ties and the scale all go
 </table>
 <p>Your settings, line and sliders are also saved inside the DAW project.</p>
 
-<h2>12. Updates</h2>
+<h2>13. Updates</h2>
 <p>Each time the window opens, the plugin asks GitHub for the latest version number and shows a line on the display.</p>
 <table>
   <tr><td>Up to date</td><td>Your version, for 3 seconds.</td></tr>
@@ -206,18 +226,20 @@ rate, gate, rhythm, chance, mutate, velocities, rests, ties and the scale all go
 </table>
 <figure><img src="manual/update.png" alt="The display offering a newer version" style="width:38%"><figcaption>How a new version is announced</figcaption></figure>
 
-<h2>13. If something goes wrong</h2>
+<h2>14. If something goes wrong</h2>
 <table>
   <tr><td>No sound</td><td>Send its MIDI to a synth; it makes no sound itself.</td></tr>
   <tr><td>REC or STEP keeps playing</td><td>Stop the host or switch to ARP.</td></tr>
   <tr><td>REC only plays the first steps</td><td>Check that re-trigger is not on New note.</td></tr>
   <tr><td>STEP only plays part</td><td>Lengthen the host's loop.</td></tr>
   <tr><td>Euclid seems to do nothing</td><td>Set fills lower than steps.</td></tr>
+  <tr><td>Slides land on the wrong note</td><td>Make the synth's bend range match <b>bend range</b>.</td></tr>
+  <tr><td>Overlap slide does not glide</td><td>Set the synth to mono, legato, with some glide.</td></tr>
   <tr><td>Two chords recorded as one</td><td>Release the first chord fully before the next.</td></tr>
   <tr><td>Anything else</td><td>github.com/GnOhm-Labs/HeavensGate/issues</td></tr>
 </table>
 
-<h2>14. Credits</h2>
+<h2>15. Credits</h2>
 <p>Heavens Gate is by GnOhm-Labs, made together with Claude Code, Anthropic's AI coding tool. It uses Steinberg's VST 3
 SDK and VSTGUI. VST is a registered trademark of Steinberg Media Technologies GmbH.</p>
 </html>

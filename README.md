@@ -43,6 +43,8 @@ your DAW. It makes **no sound of its own**: put it on a track before a synth.
   step and a length of 1 to 32 steps if you want a short loop.
 - **REC**: step-record notes, chords, rests and ties from your keyboard, set each step's velocity, then transpose the line by holding a key.
 - **STEP**: a slider sequencer of 1 to 128 steps that stays in the scale you pick.
+- **Ratchet**: strike any step 1 to 4 times.
+- **Slide**, 303 style: overlapping notes, or pitch bend for synths without legato glide.
 - **Orders** for REC and STEP: forward, reverse, ping-pong, pendulum, zigzag, walk and random.
 - **Rhythm**: Euclidean fills and rotation, gate length, chance and mutate, with a seed that makes it repeatable.
 - **Playing**: loop, chaos or once; re-trigger on a new chord, a new note, every bar or never; latch.
@@ -53,6 +55,10 @@ your DAW. It makes **no sound of its own**: put it on a track before a synth.
 - **Updates**: the display says when a newer version is out, and **get** installs it.
 
 ![The REC page: a recorded line of chords with their velocities](docs/screenshots/rec.png)
+
+![Ratchet: steps struck up to four times](docs/screenshots/ratchet.png)
+
+![Slide on the STEP page, using pitch bend](docs/screenshots/slide.png)
 
 ![The STEP page: 24 steps in A harmonic minor](docs/screenshots/step.png)
 
