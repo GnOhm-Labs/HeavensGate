@@ -30,7 +30,7 @@ track before a synth.</p>
 <h2>Contents</h2>
 <ol class="toc">
   <li>What is new</li><li>Installing</li><li>A first sound</li><li>The panel</li><li>Knobs and rhythm</li>
-  <li>Order, rate and play</li><li>ARP page</li><li>REC page</li><li>STEP page</li><li>Presets</li><li>Updates</li>
+  <li>Order, rate and play</li><li>ARP page</li><li>REC page</li><li>STEP page</li><li>Drag MIDI</li><li>Presets</li><li>Updates</li>
   <li>If something goes wrong</li><li>Credits</li>
 </ol>
 
@@ -46,7 +46,7 @@ track before a synth.</p>
 or rescan.</p>
 <table>
   <tr><td>Folder</td><td>C:\Program Files\Common Files\VST3. Windows asks for permission to copy there.</td></tr>
-  <tr><td>Updating</td><td>Writing there takes administrator rights, so in 0.1.0 <b>get</b> cannot update it: download the new zip and replace the folder.</td></tr>
+  <tr><td>Updating</td><td>Writing there takes administrator rights, so <b>get</b> cannot update it there: download the new zip and replace the folder.</td></tr>
   <tr><td>Removing it</td><td>Close the DAW and delete the folder. Your presets stay in Documents.</td></tr>
 </table>
 
@@ -65,12 +65,12 @@ in the box below it, then set <b>Monitor</b> to <b>In</b>.</p>
 
 <h2>4. The panel</h2>
 <table>
-  <tr><td>Top row</td><td>The ARP, REC and STEP pages, and the presets.</td></tr>
+  <tr><td>Top row</td><td>The ARP, REC and STEP pages, and the presets. Click the GnOhm-Labs logo to open <b>gnohmlabs.gumroad.com</b> in your browser.</td></tr>
   <tr><td>Knobs</td><td>Note length, seed, rhythm, chance and mutate.</td></tr>
   <tr><td>Order, rate, play</td><td>Three rows of buttons. The lit one in each group is the current choice.</td></tr>
   <tr><td>Display</td><td>Page, order, rate, tempo, playback, rhythm dots, chord name and, for a few seconds after opening, the version.</td></tr>
-  <tr><td>Under the display</td><td>The current page's own controls.</td></tr>
-  <tr><td>Bottom</td><td>The pattern (ARP), the step pads (REC) or the sliders (STEP).</td></tr>
+  <tr><td>Under the display</td><td>On STEP, the scale. On ARP and REC this box is empty.</td></tr>
+  <tr><td>Bottom</td><td>A row with the page's own controls and <b>drag MIDI</b>, then sixteen steps: velocities on ARP and REC, note sliders on STEP.</td></tr>
 </table>
 <figure><img src="manual/screen.png" alt="The display" style="width:38%"></figure>
 <h3>Skins</h3>
@@ -126,27 +126,35 @@ over, and it counts from there until the host stops, jumps or loops.</p>
 <p>Keeps the chord playing after you let go. The next chord replaces it.</p>
 
 <h2>7. ARP page</h2>
-<p>ARP turns the keys you hold into a pattern.</p>
+<p>ARP turns the keys you hold into a pattern. Below the buttons, sixteen columns show what each step plays and how hard.</p>
+<figure><img src="docs/screenshots/arp.png" alt="The ARP page, with velocities set, one rest and one tie"></figure>
 <table>
   <tr><td>Up, Down</td><td>Lowest to highest, or highest to lowest.</td></tr>
   <tr><td>Up/Down</td><td>Up then down, without repeating the top and bottom.</td></tr>
   <tr><td>Join, Spread</td><td>From the outer notes inward, or from the middle outward.</td></tr>
-  <tr><td>Random</td><td>Different every time.</td></tr>
-  <tr><td>octaves</td><td>The arrows under the display spread the pattern over 1 to 4 octaves.</td></tr>
-  <tr><td>Pattern view</td><td>32 steps with note names once you hold notes. The playing step is lit; a dot is a silent step.</td></tr>
+  <tr><td>Random</td><td>Different every time. The note names show as the steps play.</td></tr>
+  <tr><td>octaves</td><td>Spreads the pattern over 1 to 4 octaves.</td></tr>
+  <tr><td>length</td><td>Starts the pattern over after 1 to 32 steps, so that it loops, for example, every 5. Rhythm, Chaos, chance and mutate start over with it. <b>off</b> lets it run. Use the arrows, or drag or mouse-wheel on the number.</td></tr>
+  <tr><td>note</td><td>The note each step will play. The playing step is lit; a dot is a step the Euclidean rhythm keeps silent.</td></tr>
+  <tr><td>velocity</td><td>A grey slider is untouched and plays as hard as you do. Drag, or draw across several, to set steps yourself. Right-click lets a step follow your playing again.</td></tr>
+  <tr><td>rest, tie</td><td>Silence a step, or hold the note before it through this step.</td></tr>
+  <tr><td>page, reset lane</td><td>Two pages of 16 steps. With length off, velocities, rests and ties repeat every 32 steps. <b>reset lane</b> clears them all.</td></tr>
 </table>
 
 <h2>8. REC page</h2>
 <p>REC records a line from your keyboard, one step at a time, and plays it back.</p>
-<figure><img src="docs/screenshots/rec.png" alt="The REC page with a short recorded line"></figure>
+<figure><img src="docs/screenshots/rec.png" alt="The REC page with a recorded line of chords and their velocities"></figure>
 <ol>
   <li>Press <b>record</b>. Your first note replaces the old line.</li>
   <li>Play notes one after another; each press is one step. Keys held together make a chord, up to 8 notes.</li>
   <li>Press <b>record</b> again to stop.</li>
 </ol>
 <table>
-  <tr><td>rest, tie</td><td>Add a silent step, or hold the previous step one step longer. The sustain pedal writes a rest, or a tie while a key is held.</td></tr>
-  <tr><td>back, clear</td><td>Remove the last step, or empty the line. A line holds up to 64 steps.</td></tr>
+  <tr><td>page, length</td><td>16 steps to a page, pages 1 to 4, for up to 64 steps. <b>length</b> shows how many are recorded. While recording, the view follows to the page being written.</td></tr>
+  <tr><td>rest, tie (top row)</td><td>Add a silent step, or hold the previous step one step longer. The sustain pedal writes a rest, or a tie while a key is held.</td></tr>
+  <tr><td>back, clear</td><td>Remove the last step, or empty the line.</td></tr>
+  <tr><td>rest, tie (under a step)</td><td>Switch that step to a rest or a tie. Click again and its notes come back.</td></tr>
+  <tr><td>velocity</td><td>Drag, or draw across several steps. A chord's notes are all set together. Right-click puts a step at 102.</td></tr>
   <tr><td>Playing it</td><td>While the host runs it plays with no keys held. Hold a key to transpose: the first recorded note is the key that leaves it unchanged. With the host stopped, hold a key.</td></tr>
   <tr><td>Order</td><td>Forward, Reverse, Ping-pong (each end once), Pendulum (each end twice), Zigzag (two on, one back), Walk (to a neighbour) and Random. Ties are ignored in Chaos, Random and Walk.</td></tr>
   <tr><td>Silencing it</td><td>Switch to ARP, stop the host or press <b>clear</b>.</td></tr>
@@ -156,7 +164,7 @@ over, and it counts from there until the host stops, jumps or loops.</p>
 <p>STEP is a slider sequencer of 1 to 128 steps that stays in a scale. It shares the order buttons with REC.</p>
 <figure><img src="docs/screenshots/step.png" alt="The STEP page, 24 steps in A harmonic minor"></figure>
 <table>
-  <tr><td>Scale</td><td>Pick the root under the display, then the scale with its arrows: chromatic, major, minor, harmonic minor, dorian, mixolydian, major penta or minor penta.</td></tr>
+  <tr><td>Scale</td><td>Pick the root under the display, then the scale with the arrows beside its name: chromatic, major, minor, harmonic minor, dorian, mixolydian, major penta or minor penta.</td></tr>
   <tr><td>octaves</td><td>1 to 4: how far the sliders reach above and below the middle.</td></tr>
   <tr><td>Sliders</td><td>The middle is the root, or the key you hold; each notch is one note of the scale. Drag across to draw a shape, right-click for the middle.</td></tr>
   <tr><td>on, tie</td><td>Mute a step, or hold the previous note. A note and its ties light up together.</td></tr>
@@ -164,8 +172,18 @@ over, and it counts from there until the host stops, jumps or loops.</p>
   <tr><td>Playing it</td><td>While the host runs it plays with no keys held. It follows the song position until a key starts it over (New chord or New note). With Free it always follows the song, so a short host loop plays only part of a long sequence.</td></tr>
 </table>
 
-<h2>10. Presets</h2>
-<p>A preset holds every setting, the recorded line and the sliders.</p>
+<h2>10. Drag MIDI</h2>
+<p>Drag the <b>drag MIDI</b> button on to a track in your DAW to get the page's pattern as a MIDI file. Order, octaves,
+rate, gate, rhythm, chance, mutate, velocities, rests, ties and the scale all go with it.</p>
+<table>
+  <tr><td>Length</td><td>The box beside the button: <b>auto</b>, or 1, 2, 4, 8 or 16 bars. Auto picks a length that loops cleanly, up to 16 bars, or 4 bars where the pattern never quite repeats.</td></tr>
+  <tr><td>Notes</td><td>ARP uses the chord you hold, or the last one you played. REC and STEP are transposed only while you hold a key.</td></tr>
+  <tr><td>Random order</td><td>Each drag is a new take, not a copy of what you just heard.</td></tr>
+  <tr><td>Files</td><td>Kept in Documents\VST3 Presets\Heavens Gate\MIDI, so that a project pointing at one keeps finding it.</td></tr>
+</table>
+
+<h2>11. Presets</h2>
+<p>A preset holds every setting, the recorded line, the sliders and the velocities.</p>
 <table>
   <tr><td>save</td><td>Asks for a name and writes a .vstpreset file.</td></tr>
   <tr><td>load</td><td>Opens a preset file you pick.</td></tr>
@@ -174,7 +192,7 @@ over, and it counts from there until the host stops, jumps or loops.</p>
 </table>
 <p>Your settings, line and sliders are also saved inside the DAW project.</p>
 
-<h2>11. Updates</h2>
+<h2>12. Updates</h2>
 <p>Each time the window opens, the plugin asks GitHub for the latest version number and shows a line on the display.</p>
 <table>
   <tr><td>Up to date</td><td>Your version, for 3 seconds.</td></tr>
@@ -184,7 +202,7 @@ over, and it counts from there until the host stops, jumps or loops.</p>
 </table>
 <figure><img src="manual/update.png" alt="The display offering a newer version" style="width:38%"><figcaption>How a new version is announced</figcaption></figure>
 
-<h2>12. If something goes wrong</h2>
+<h2>13. If something goes wrong</h2>
 <table>
   <tr><td>No sound</td><td>Send its MIDI to a synth; it makes no sound itself.</td></tr>
   <tr><td>REC or STEP keeps playing</td><td>Stop the host or switch to ARP.</td></tr>
@@ -195,7 +213,7 @@ over, and it counts from there until the host stops, jumps or loops.</p>
   <tr><td>Anything else</td><td>github.com/GnOhm-Labs/HeavensGate/issues</td></tr>
 </table>
 
-<h2>13. Credits</h2>
+<h2>14. Credits</h2>
 <p>Heavens Gate is by GnOhm-Labs, made together with Claude Code, Anthropic's AI coding tool. It uses Steinberg's VST 3
 SDK and VSTGUI. VST is a registered trademark of Steinberg Media Technologies GmbH.</p>
 </html>

@@ -8,7 +8,7 @@ are GnOhm-Labs'; Claude, Anthropic's AI, wrote the code for me.
 
 Version 0.1.0, an early build.
 
-![The ARP page: holding Cmaj7, with the pattern it plays](docs/screenshots/arp.png)
+![The ARP page: holding Cmaj7, with the notes it plays and their velocities](docs/screenshots/arp.png)
 
 **Three skins:** White, Striped and Black. Right-click an empty spot on the panel for the menu.
 
@@ -25,7 +25,7 @@ Get **HeavensGate-windows.zip** from the [releases page](https://github.com/GnOh
 
 (Windows asks for permission), then restart your DAW or rescan.
 
-> **Updating:** writing to that folder takes administrator rights, so in 0.1.0 the **get** button shows
+> **Updating:** writing to that folder takes administrator rights, so the **get** button shows
 > "couldn't update" there. Download the new zip and replace the folder instead.
 
 ## What it is
@@ -35,18 +35,20 @@ your DAW. It makes **no sound of its own**: put it on a track before a synth.
 
 ## What it does
 
-- **ARP**: up, down, up/down, join, spread and random, over 1 to 4 octaves, with the pattern shown as it plays.
-- **REC**: step-record notes, chords, rests and ties from your keyboard, then transpose the line by holding a key.
+- **ARP**: up, down, up/down, join, spread and random, over 1 to 4 octaves, with a velocity, rest and tie for each
+  step and a length of 1 to 32 steps if you want a short loop.
+- **REC**: step-record notes, chords, rests and ties from your keyboard, set each step's velocity, then transpose the line by holding a key.
 - **STEP**: a slider sequencer of 1 to 128 steps that stays in the scale you pick.
 - **Orders** for REC and STEP: forward, reverse, ping-pong, pendulum, zigzag, walk and random.
 - **Rhythm**: Euclidean fills and rotation, gate length, chance and mutate, with a seed that makes it repeatable.
 - **Playing**: loop, chaos or once; re-trigger on a new chord, a new note, every bar or never; latch.
+- **Drag MIDI**: drag the pattern on to a track as a MIDI file.
 - **Chord names** on the display.
 - **Skins**: White, Striped or Black, from a right-click menu.
 - **Presets**: save, load and step through them from the panel.
 - **Updates**: the display says when a newer version is out, and **get** installs it.
 
-![The REC page: a note, a chord, a tie, a rest and another note](docs/screenshots/rec.png)
+![The REC page: a recorded line of chords with their velocities](docs/screenshots/rec.png)
 
 ![The STEP page: 24 steps in A harmonic minor](docs/screenshots/step.png)
 
