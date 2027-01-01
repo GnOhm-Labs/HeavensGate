@@ -1,7 +1,14 @@
-# Heavens Gate (Early Build)
+Heavens Gate is a MIDI arpeggiator and step sequencer.
 
-**A MIDI arpeggiator and step sequencer that looks like a piece of hardware.**
-A VST3 plugin for 64-bit Windows, by GnOhm-Labs.
+ARP turns the chord you hold into a pattern. REC records notes and chords step by step from your keyboard. STEP is a classic sequencer with up to 128 steps that stays in a scale. Also: velocity, rest and tie per step, ratchet, 303-style slide, drag MIDI into your DAW, Euclidean rhythm, chance and mutate, presets, and seven skins.
+
+VST3 for 64-bit Windows. An early build (0.1.2). Unzip and copy the HeavensGate.vst3 folder to C:\Program Files\Common Files\VST3, then rescan in your DAW.
+
+Manual, pictures and updates: https://github.com/GnOhm-Labs/HeavensGate
+
+Made by GnOhm-Labs, 
+
+Framework made with Claude Code.
 
 **Made with [Claude Code](https://claude.com/claude-code):** the ideas, the choices and the testing
 are GnOhm-Labs'; Claude, Anthropic's AI, wrote the code for me.
