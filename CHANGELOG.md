@@ -7,6 +7,9 @@
 - STEP: velocity for each step.
 - One row of sliders at a time, picked with a selector; a page display on every page.
 - ARP Random plays every note once before any comes back.
+- The same toolbar on every page: page, row, drag MIDI and length.
+- REC: arrows on the length, to play only the first steps of a line.
+- Two more skins, Black & White and White & Black, and wooden sides on all but Cyberpunk.
 
 ## 0.1.1
 

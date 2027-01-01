@@ -37,7 +37,7 @@ track before a synth.</p>
 <h2 class="page">1. What is new</h2>
 <div class="new">
 <h3>0.1.2</h3>
-<ul><li>Slide, 303 style, on ARP, REC and STEP: overlapping notes or pitch bend.</li><li>Ratchet: strike a step 1 to 4 times.</li><li>STEP: velocity for each step.</li><li>One row of sliders at a time, picked with a selector; a page display on every page.</li><li>ARP Random plays every note once before any comes back.</li></ul>
+<ul><li>Slide, 303 style, on ARP, REC and STEP: overlapping notes or pitch bend.</li><li>Ratchet: strike a step 1 to 4 times.</li><li>STEP: velocity for each step.</li><li>One row of sliders at a time, picked with a selector; a page display on every page.</li><li>ARP Random plays every note once before any comes back.</li><li>The same toolbar on every page: page, row, drag MIDI and length.</li><li>REC: arrows on the length, to play only the first steps of a line.</li><li>Two more skins, Black &amp; White and White &amp; Black, and wooden sides on all but Cyberpunk.</li></ul>
 <h3>0.1.1</h3>
 <ul><li>Two new skins: Cyberpunk and Vintage.</li><li>Drag MIDI: drag the pattern on to a track in your DAW.</li><li>ARP: velocity, rest and tie for each step.</li><li>ARP: a length of 1 to 32 steps for short loops.</li><li>REC: a new page with 16 steps at a time, velocity sliders and rest and tie on each step.</li><li>Click the GnOhm-Labs logo to open the shop.</li><li>STEP: a display for the scale name.</li></ul>
 <h3>First release, 0.1.0</h3>
@@ -74,16 +74,18 @@ in the box below it, then set <b>Monitor</b> to <b>In</b>.</p>
   <tr><td>Order, rate, play</td><td>Three rows of buttons. The lit one in each group is the current choice.</td></tr>
   <tr><td>Display</td><td>Page, order, rate, tempo, playback, rhythm dots, chord name and, for a few seconds after opening, the version.</td></tr>
   <tr><td>Under the display</td><td>The slide settings while the slide row is showing. Otherwise the scale on STEP, and nothing on ARP and REC.</td></tr>
-  <tr><td>Bottom</td><td>A row with the page's own controls and <b>drag MIDI</b>, then sixteen steps. One row of sliders shows at a time: pick it with the arrows beside its name. The <b>page</b> arrows turn to the next 16 steps, and a dot for each page sits beside the number.</td></tr>
+  <tr><td>Bottom</td><td>A row with <b>page</b>, the row selector, <b>drag MIDI</b> and <b>length</b>, in the same places on every page, then the page's own controls, and sixteen steps below. One row of sliders shows at a time: pick it with the arrows beside its name. The <b>page</b> arrows turn to the next 16 steps, and a dot for each page sits beside the number.</td></tr>
 </table>
 <figure><img src="manual/screen.png" alt="The display" style="width:38%"></figure>
 <h3>Skins</h3>
-<p><b>Right-click the bare panel</b>, anywhere that is not a control, for the skin menu, and pick <b>White</b>, <b>Striped</b>, <b>Black</b>, <b>Cyberpunk</b> or <b>Vintage</b>. The plugin remembers your choice. (On a
+<p><b>Right-click the bare panel</b>, anywhere that is not a control, for the skin menu, and pick <b>White</b>, <b>Striped</b>, <b>Black</b>, <b>Cyberpunk</b>, <b>Vintage</b>, <b>Black &amp; White</b> or <b>White &amp; Black</b>. The plugin remembers your choice. (On a
 knob or a slider, a right click still resets it.)</p>
 <figure><img src="docs/screenshots/striped.png" alt="The panel in the Striped skin"><figcaption>Striped</figcaption></figure>
 <figure><img src="docs/screenshots/plain.png" alt="The panel in the Black skin"><figcaption>Black</figcaption></figure>
 <figure><img src="docs/screenshots/cyber.png" alt="The panel in the Cyberpunk skin"><figcaption>Cyberpunk</figcaption></figure>
 <figure><img src="docs/screenshots/vintage.png" alt="The panel in the Vintage skin"><figcaption>Vintage</figcaption></figure>
+<figure><img src="docs/screenshots/mono.png" alt="The panel in the Black &amp; White skin"><figcaption>Black &amp; White</figcaption></figure>
+<figure><img src="docs/screenshots/inverted.png" alt="The panel in the White &amp; Black skin"><figcaption>White &amp; Black</figcaption></figure>
 
 <h2>5. Knobs and rhythm</h2>
 <p>Drag a knob up or down. Hold <b>Shift</b> for fine movement, right-click to reset it, or use the mouse wheel.</p>
@@ -157,7 +159,7 @@ over, and it counts from there until the host stops, jumps or loops.</p>
   <li>Press <b>record</b> again to stop.</li>
 </ol>
 <table>
-  <tr><td>page, length</td><td>16 steps to a page, pages 1 to 4, for up to 64 steps. <b>length</b> shows how many are recorded. While recording, the view follows to the page being written.</td></tr>
+  <tr><td>page, length</td><td>16 steps to a page, pages 1 to 4, for up to 64 steps. <b>length</b> is how many steps play: the arrows, or the mouse wheel on the number, play only the first ones. Nothing is deleted; the rest are greyed over and can still be edited. <b>clear</b> or a new recording goes back to all of them. While recording, the view follows to the page being written.</td></tr>
   <tr><td>rest, tie (top row)</td><td>Add a silent step, or hold the previous step one step longer. The sustain pedal writes a rest, or a tie while a key is held.</td></tr>
   <tr><td>back, clear</td><td>Remove the last step, or empty the line.</td></tr>
   <tr><td>rest, tie (under a step)</td><td>Switch that step to a rest or a tie. Click again and its notes come back.</td></tr>
@@ -178,7 +180,7 @@ over, and it counts from there until the host stops, jumps or loops.</p>
   <tr><td>velocity</td><td>How hard each step plays, 102 until you change it. Drag, or draw across several.</td></tr>
   <tr><td>Sliders</td><td>The middle is the root, or the key you hold; each notch is one note of the scale. Drag across to draw a shape, right-click for the middle.</td></tr>
   <tr><td>on, tie</td><td>Mute a step, or hold the previous note. A note and its ties light up together.</td></tr>
-  <tr><td>Length</td><td>16 steps to a page, pages 1 to 8. Use −16, −1, +1 and +16, or <b>set end</b> and click the last step.</td></tr>
+  <tr><td>Length</td><td>16 steps to a page, pages 1 to 8. Use the arrows beside <b>length</b>, drag or mouse-wheel on the number, or press <b>set end</b> and click the last step.</td></tr>
   <tr><td>Playing it</td><td>While the host runs it plays with no keys held. It follows the song position until a key starts it over (New chord or New note). With Free it always follows the song, so a short host loop plays only part of a long sequence.</td></tr>
 </table>
 
